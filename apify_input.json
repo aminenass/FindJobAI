@@ -1,0 +1,8 @@
+{
+  "urls": [
+    "https://www.linkedin.com/jobs/search/?keywords=digital%20marketing&location=New%20York%2C%20USA",
+    "https://www.linkedin.com/jobs/search/?keywords=growth%20marketing&location=New%20York%2C%20USA"
+  ],
+  "scrapeCompany": true,
+  "count": 50
+}
