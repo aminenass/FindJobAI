@@ -78,6 +78,8 @@ Edit `resume.txt` with your skills and experience. The AI uses this file to calc
 
 ```bash
 node main.js
+# or
+npm start
 ```
 
 Output is printed to the console.

@@ -3,12 +3,13 @@
   "version": "1.0.0",
   "main": "main.js",
   "scripts": {
+    "start": "node main.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "aminenass",
   "license": "ISC",
-  "description": "",
+  "description": "AI-powered job scraper that fetches LinkedIn jobs via Apify, evaluates match against a candidate resume using OpenRouter, and writes results to Google Sheets.",
   "dependencies": {
     "apify-client": "^2.11.1",
     "dotenv": "^16.4.7",
